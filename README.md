@@ -79,7 +79,40 @@ The cities and towns this repository names — **10 cities**, **85 towns** and 1
 | Mayama | town | -3.8452 | 14.8878 |
 | Mayoko | town | -2.2877 | 12.8075 |
 | Mbalam | town | 2.2236 | 13.8160 |
-
-The other 35 towns are in the same files, in name order within their part.
+| Mbanza-Ndounga | town | -4.5196 | 15.0091 |
+| Mbomo | town | 0.4329 | 14.6975 |
+| Mbé | town | -3.3048 | 15.8956 |
+| Mfouati | town | -4.3955 | 13.8230 |
+| Mimbelli | town | 2.8996 | 17.6725 |
+| Mindouli | town | -4.2747 | 14.3574 |
+| Mokéko | town | 1.5634 | 15.9469 |
+| Mongolo | town | -2.4234 | 16.1354 |
+| Mossaka | town | -1.2259 | 16.7947 |
+| Mossendjo | town | -2.9454 | 12.7155 |
+| Moualé | town | 3.3751 | 17.1775 |
+| Moumpoutou | town | 2.9950 | 17.4827 |
+| Moungoundou | town | -2.6714 | 12.6736 |
+| Moutamba | town | -2.9902 | 12.6403 |
+| Mouyondzi | town | -3.9955 | 13.9219 |
+| Mpouya | town | -2.6150 | 16.2129 |
+| Mvouti | town | -4.2414 | 12.4888 |
+| Ngabé | town | -3.2148 | 16.1679 |
+| Ngo | town | -2.4847 | 15.7470 |
+| Ngoma-Tsétsé | town | -4.2316 | 15.1096 |
+| Nyanga | town | -2.9142 | 11.8892 |
+| Odziba | town | -3.5851 | 15.5174 |
+| Okoyo | town | -1.4660 | 15.0749 |
+| Ongogni | town | -1.5924 | 16.0096 |
+| Oyo | town | -1.1604 | 15.9735 |
+| Pikounda | town | 0.5495 | 16.6358 |
+| Pokola | town | 1.4121 | 16.3229 |
+| Sembé | town | 1.6552 | 14.5709 |
+| Sibiti | town | -3.6847 | 13.3507 |
+| Sombo | town | 2.6353 | 17.1833 |
+| Souanké | town | 2.0609 | 14.1324 |
+| Tchiamba-Nzassi | town | -4.9808 | 12.0386 |
+| Tshumbiri | town | -2.6388 | 16.2445 |
+| Vinza | town | -3.4064 | 14.5499 |
+| Zanaga | town | -2.8502 | 13.8234 |
 
 Every settlement this country has — down to the hamlets and the neighbourhoods — is in `cities/`, one row per place, the same `[id, lat, lon, name, kind]` shape as `places/`.
